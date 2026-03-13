@@ -2,6 +2,14 @@
 
 AI-powered HR chatbot for automated first-round candidate screening.
 
+## Screenshots
+
+![Screenshot 1](screenshots/1.webp)
+![Screenshot 2](screenshots/2.webp)
+![Screenshot 3](screenshots/3.webp)
+![Screenshot 4](screenshots/4.webp)
+![Screenshot 5](screenshots/5.webp)
+
 ## Quick Start
 
 ### Backend
